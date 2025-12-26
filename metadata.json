@@ -1,0 +1,8 @@
+{
+  "name": "NicheAtlas",
+  "description": "A high-authority, multi-niche international blog and CMS platform with premium content gating, digital store, and comprehensive admin dashboard.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
